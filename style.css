@@ -536,3 +536,48 @@ margin-bottom: 30px;
     border-radius: 8px;
     line-height: 1.7;
 }
+
+/* Spotlight papers */
+
+.spotlight-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.spotlight-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 1.2rem;
+    border-left: 5px solid #17a2b8;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    transition: transform 0.2s ease;
+}
+
+.spotlight-card:hover {
+    transform: translateY(-3px);
+}
+
+.spotlight-card h3 {
+    margin-bottom: 0.3rem;
+    font-size: 1.25rem;
+}
+
+.spotlight-affiliation {
+    color: #666;
+    font-size: 0.95rem;
+    margin-bottom: 0.8rem;
+}
+
+.spotlight-meta {
+    margin-bottom: 0.4rem;
+    font-size: 0.95rem;
+    color: #555;
+}
+
+.spotlight-paper-title {
+    margin-top: 0.75rem;
+    margin-bottom: 1rem;
+    line-height: 1.4;
+}
